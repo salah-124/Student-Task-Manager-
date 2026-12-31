@@ -17,7 +17,7 @@ Python · Streamlit · Pandas
 
 ## Screenshots
 
-<img src="docs/screenshots/01-add-a-task.png" alt="Add A Task" width="240"> <img src="docs/screenshots/02-task-details.png" alt="Task Details" width="240"> <img src="docs/screenshots/03-your-tasks.png" alt="Your Tasks" width="240"> <img src="docs/screenshots/04-feedback.png" alt="Feedback" width="240">
+<img src="docs/screenshots/tasks-01.jpg" alt="Add A Task" width="240"> <img src="docs/screenshots/tasks-02.jpg" alt="Task Details" width="240"> <img src="docs/screenshots/tasks-03.jpg" alt="Your Tasks" width="240"> <img src="docs/screenshots/tasks-04.jpg" alt="Feedback" width="240">
 
 ## Project Structure
 
